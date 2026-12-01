@@ -13,6 +13,7 @@
 		"@pick(semicolon)ЫЫ с боргами метакомят проверте",
 		"@pick(semicolon)чоо??????????? @pick(bug)",
 		"@pick(semicolon)КАК ЖЕ ЗАЕБАЛИ ХУЕСОСЫ КОТОРЫЙ ПРОВОЦИРУЮТ СБ РАДИ ПОПИЗДИТЬСЯ!!",
+		"@pick(semicolon)@pick(map) хуйня, скип на @pick(map)",
 		"ебало @pick(admins) претставили?",
 		"я щас как смешаъю @pick(powergame_potions), @pick(powergame_potions) и @pick(powergame_potions)",
 		"мне пожалуйста @pick(powergame_tools), @pick(powergame_shoes), @pick(powergame_potions), @pick(powergame_acronym), @pick(powergame_animal), @pick(powergame_implant), @pick(powergame_hud), @pick(powergame_pump), @pick(powergame_tube), @pick(powergame_anti), @pick(powergame_ator), @pick(powergame_ammo)",
@@ -32,27 +33,23 @@
 		"МАМУ УКРАЛИ!!",
 		"ГДЕ МОЙ КВАСС, ААаааа!!!"
 	],
-	
 	"semicolon": [
 		"",
 		";",
 		".h"
 	],
-
 	"powergame_tools": [
 		"легендарные инструменты абдукторов",
 		"инженерные инструменты абдукторов",
 		"хирургические инструменты абдукторов",
 		"музыкальные инструменты абдукторов"
 	],
-
 	"powergame_shoes": [
 		"джампбутсы",
 		"магбутсы",
 		"подкрадутсы",
 		"красные скороходы"
 	],
-
 	"powergame_potions": [
 		"красное зелье",
 		"синее зелье",
@@ -63,7 +60,6 @@
 		"зелье против поноса",
 		"зелье против засоса"
 	],
-
 	"powergame_acronym": [
 		"РЦД",
 		"РПД",
@@ -71,8 +67,7 @@
 		"РКС",
 		"СВД"
 	],
-
-	"powergame_animal":[
+	"powergame_animal": [
 		"мур",
 		"мяу",
 		"гав",
@@ -81,20 +76,17 @@
 		"угу",
 		"уву"
 	],
-
 	"powergame_implant": [
 		"х-рей имплант",
 		"у-рей имплант",
 		"z-рей имплант"
 	],
-
 	"powergame_hud": [
 		"СБ-худ",
 		"мед-худ",
 		"антаг-худ",
 		"админ-худ"
 	],
-
 	"powergame_pump": [
 		"помпу плюс",
 		"помпу минус",
@@ -102,21 +94,18 @@
 		"помпу разделение",
 		"помпу ... забыл"
 	],
-
 	"powergame_tube": [
 		"дыхательную трубку",
 		"выдыхательную трубку",
 		"вздыхательную трубку",
 		"подыхательную трубку"
 	],
-
 	"powergame_anti": [
 		"антидроп",
 		"антистан",
 		"антисон",
 		"анти скилл-ишуй"
 	],
-
 	"powergame_ator": [
 		"акселератор",
 		"иммолятор",
@@ -124,13 +113,11 @@
 		"антиантагоинатор",
 		"антиадминприебалсянатор"
 	],
-
 	"powergame_ammo": [
 		"пульсслаги",
 		"лазерслаги",
 		"тазерслаги"
 	],
-
 	"admins": [
 		"одмины",
 		"педали",
@@ -139,7 +126,6 @@
 		"одмемы",
 		"черти с кнопками"
 	],
-
 	"random_gibberish": [
 		"Z",
 		"V",
@@ -147,7 +133,6 @@
 		"шкибиди",
 		"доп доп ес ес"
 	],
-
 	"servers": [
 		"масмета",
 		"мамета",
@@ -156,7 +141,6 @@
 		"ассмета",
 		"мамета"
 	],
-
 	"create_verbs": [
 		"дай",
 		"делай",
@@ -164,7 +148,6 @@
 		"меня",
 		"БЫСТРО дай"
 	],
-
 	"create_nouns": [
 		"аптуктара",
 		"антагумы",
@@ -175,7 +158,6 @@
 		"антагуса",
 		"херетика"
 	],
-
 	"bug": [
 		"",
 		"накодил гавна!!!",
@@ -186,7 +168,6 @@
 		"маппёр хренов",
 		"ну и спрайт высрал"
 	],
-	
 	"god_foe": [
 		"BLASPHEMERS",
 		"PARASITES",
@@ -194,10 +175,9 @@
 		"UNBELIEVERS",
 		"WEAKLINGS",
 		"HERETICS",
-        "INSECTS",
-        "MORTALS"
-    ],
-
+		"INSECTS",
+		"MORTALS"
+	],
 	"god_aggressive": [
 		"ALL WILL FALL BEFORE ME!",
 		"BURN, @pick(god_foe)!",
@@ -207,7 +187,6 @@
 		"BLEED, @pick(god_foe)!",
 		"DIE, @pick(god_foe)!"
 	],
-
 	"god_neutral": [
 		"BE HEALED, MORTALS. I AM FEELING MERCIFUL.",
 		"BEGONE, MORTALS.",
@@ -223,18 +202,24 @@
 		"QUIET",
 		"STOP"
 	],
-
 	"god_unstun": [
 		"GET UP, PRIEST.",
 		"GET UP. I HAVE NO TIME TO LOSE.",
 		"GET UP."
-    ],
-
+	],
 	"god_heal": [
 		"BE HEALED, PRIEST.",
 		"YOU SHALL SURVIVE THIS, MY PRIEST.",
 		"YOU WILL LIVE TO SEE ANOTHER DAY.",
 		"YOUR LIFE IS IMPORTANT. KEEP IT."
+	],
+	"maps": [
+		"Трамм",
+		"Айсбокс",
+		"Мета",
+		"Кило",
+		"Кила",
+		"Протобокс",
+		"Стройка"
 	]
-
 }
